@@ -1,0 +1,92 @@
+# Android/Gradle
+*.apk
+*.aar
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# Android Studio
+.idea/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+
+# Local properties
+local.properties
+gradle.properties
+
+# Generated files
+bin/
+gen/
+out/
+.externalNativeBuild/
+.cxx/
+
+# Gradle wrapper
+gradle-wrapper.jar
+
+# Test results
+.junit/
+
+# Log files
+*.log
+*.txt
+
+# IDE specific files
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Kotlin
+*.kt.bak
+
+# Build outputs
+app/build/outputs/
+
+# Temporary files
+tmp/
+temp/
+.tmp/
+
+# Test reports
+reports/
+testResults/
+
+# Lint results
+lint-results/
+lint-results.html
+
+# Coverage
+coverage/
+jacoco/
+
+# Ktlint
+.ktlint
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Node (if using Gradle Node plugin)
+node_modules/
+npm-debug.log
+
+# Environment files
+.env
+.env.local
+.env.*.local
